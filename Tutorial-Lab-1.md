@@ -12,14 +12,16 @@ Lab Assignment #1
 
 ### Board
 https://github.com/revanthchakilam/5551_ASE_Assignments/blob/master/Lab1/Documentation/Boards.PNG
+### Milestones
+https://github.com/revanthchakilam/5551_ASE_Assignments/blob/master/Lab1/Documentation/Milestones.PNG
 ### Increment 1
 https://github.com/revanthchakilam/5551_ASE_Assignments/blob/master/Lab1/Documentation/Increment1.PNG
 ### Increment 2
 https://github.com/revanthchakilam/5551_ASE_Assignments/blob/master/Lab1/Documentation/Increment2.PNG
 ### Increment 3
 https://github.com/revanthchakilam/5551_ASE_Assignments/blob/master/Lab1/Documentation/Increment3.PNG
-
-
+### Issues
+https://github.com/revanthchakilam/5551_ASE_Assignments/blob/master/Lab1/Documentation/Issues.PNG
 
 
 
