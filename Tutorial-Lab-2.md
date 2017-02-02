@@ -63,6 +63,13 @@ Q4 - Code Quality: Check the quality of your code usingJavaScript Code Quality T
 
 ***
 ***
+
+Q5 - Use LocalStorage to store the details of the users.
+
+[Local storage](https://github.com/revanthchakilam/5551_ASE_Assignments/blob/master/Lab2/Documentation/localstorage.PNG)
+![localstorage](https://github.com/revanthchakilam/5551_ASE_Assignments/blob/master/Lab2/Documentation/localstorage.PNG)
+***
+***  
 Q - Validations at login page
 
 a) When user does not give any field value while logging in
