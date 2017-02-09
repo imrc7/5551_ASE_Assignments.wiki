@@ -48,13 +48,18 @@ Lab Assignment #3
 [search results](https://github.com/revanthchakilam/5551_ASE_Assignments/blob/master/Lab3/Documentation/indexpageaftersearch1.JPG)
 ![](https://github.com/revanthchakilam/5551_ASE_Assignments/blob/master/Lab3/Documentation/indexpageaftersearch1.JPG)
 
+### On clicking more images link
+
+[Index page - more images](https://github.com/revanthchakilam/5551_ASE_Assignments/blob/master/Lab3/Documentation/moreimageslink.JPG)
+![](https://github.com/revanthchakilam/5551_ASE_Assignments/blob/master/Lab3/Documentation/moreimageslink.JPG)
+
 ## c) Response Voice API - Instant text to speech
 ### On click the play audio button, it converts the description text in to speech and end user can hear it.
 
 [Play audio: Text to speech](https://github.com/revanthchakilam/5551_ASE_Assignments/blob/master/Lab3/Documentation/indexpageaftersearch2.JPG)
 ![](https://github.com/revanthchakilam/5551_ASE_Assignments/blob/master/Lab3/Documentation/indexpageaftersearch2.JPG)
 
-### After clicking the log out button, it displays a new page where you have access to log in back
+### After clicking the log out button, it displays a new page where you have access to log in back and redirects to home page
 
 [Logout Page](https://github.com/revanthchakilam/5551_ASE_Assignments/blob/master/Lab3/Documentation/logoutpage.JPG)
 ![](https://github.com/revanthchakilam/5551_ASE_Assignments/blob/master/Lab3/Documentation/logoutpage.JPG)
@@ -84,6 +89,19 @@ Lab Assignment #3
 ![](https://github.com/revanthchakilam/5551_ASE_Assignments/blob/master/Lab3/Documentation/jslinterrors.JPG)
 
 ***
+## Q- Validations
 
+## When user leaves the login details empty
 
+[Empty credentials](https://github.com/revanthchakilam/5551_ASE_Assignments/blob/master/Lab3/Documentation/validation1.JPG)
+![](https://github.com/revanthchakilam/5551_ASE_Assignments/blob/master/Lab3/Documentation/validation1.JPG)
+
+## When user enters invalid credentials (user/password)
+
+[Invalid credentials](https://github.com/revanthchakilam/5551_ASE_Assignments/blob/master/Lab3/Documentation/validation2.JPG)
+![](https://github.com/revanthchakilam/5551_ASE_Assignments/blob/master/Lab3/Documentation/validation2.JPG)
+ 
+
+***
+# END
 
