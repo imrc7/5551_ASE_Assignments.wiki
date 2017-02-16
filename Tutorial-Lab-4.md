@@ -57,8 +57,8 @@ Lab Assignment #4
 
 ![](https://github.com/revanthchakilam/5551_ASE_Assignments/blob/master/Lab4/Documentation/logoutredirect.png)
 
-# Bonus Points
-## Create an innovative application and deploy it on smart watch emulator.
+
+# Create an innovative application and deploy it on smart watch emulator.
 
 ### Speech to text application
 
