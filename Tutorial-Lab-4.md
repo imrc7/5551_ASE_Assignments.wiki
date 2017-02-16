@@ -11,7 +11,7 @@ Lab Assignment #4
 
 ## TubeX7
 
-![](https://github.com/revanthchakilam/5551_ASE_Assignments/blob/master/Lab4/Documentation/app_icon.JPG)
+![](https://github.com/revanthchakilam/5551_ASE_Assignments/blob/master/Lab4/Documentation/app_icon1.JPG)
 
 ### a) Login 
 
@@ -62,21 +62,21 @@ Lab Assignment #4
 
 ### Speech to text application
 
-[Home](https://github.com/revanthchakilam/5551_ASE_Assignments/blob/master/Lab4/Documentation/smartwatch1.png)
+[Home](https://github.com/revanthchakilam/5551_ASE_Assignments/blob/master/Lab4/Documentation/smartwatch.png)
 
-![](https://github.com/revanthchakilam/5551_ASE_Assignments/blob/master/Lab4/Documentation/smartwatch1.png)
+![](https://github.com/revanthchakilam/5551_ASE_Assignments/blob/master/Lab4/Documentation/smartwatch.png)
 
 ### Tap on the mic to speak something
 
-![](https://github.com/revanthchakilam/5551_ASE_Assignments/blob/master/Lab4/Documentation/smartwatch2.png)
+![](https://github.com/revanthchakilam/5551_ASE_Assignments/blob/master/Lab4/Documentation/smartwatch1.png)
 
-![](https://github.com/revanthchakilam/5551_ASE_Assignments/blob/master/Lab4/Documentation/smartwatch3.png)
+![](https://github.com/revanthchakilam/5551_ASE_Assignments/blob/master/Lab4/Documentation/smartwatch2.png)
 
 ### The smart app results with the text
 
-[smartwatchoutput](https://github.com/revanthchakilam/5551_ASE_Assignments/blob/master/Lab4/Documentation/smartwatch4.png)
+[smartwatch output](https://github.com/revanthchakilam/5551_ASE_Assignments/blob/master/Lab4/Documentation/smartwatch3.png)
 
-![](https://github.com/revanthchakilam/5551_ASE_Assignments/blob/master/Lab4/Documentation/smartwatch4.png)
+![](https://github.com/revanthchakilam/5551_ASE_Assignments/blob/master/Lab4/Documentation/smartwatch3.png)
 
 # Storing the registration details using stored preferences and validating them back at the login
 
