@@ -99,7 +99,7 @@ Lab Assignment #5
 
 ### If user leaves the password field empty
 
-![](https://github.com/revanthchakilam/5551_ASE_Assignments/blob/master/Lab5/Documentation/validation1.jpeg)
+![](https://github.com/revanthchakilam/5551_ASE_Assignments/blob/master/Lab5/Documentation/validation2.jpeg)
 
 ***
 ***
