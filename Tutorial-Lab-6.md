@@ -31,3 +31,24 @@ Lab Assignment #6
 ### Quit option redirects to home page
 
 ![](https://github.com/revanthchakilam/5551_ASE_Assignments/blob/master/Lab5/Documentation/smart4.JPG)
+
+# (Lab 4) - Smart Watch Application.
+
+### Speech to text application
+
+[Home](https://github.com/revanthchakilam/5551_ASE_Assignments/blob/master/Lab4/Documentation/smartwatch.png)
+
+![](https://github.com/revanthchakilam/5551_ASE_Assignments/blob/master/Lab4/Documentation/smartwatch.png)
+
+### Tap on the mic to speak something
+
+![](https://github.com/revanthchakilam/5551_ASE_Assignments/blob/master/Lab4/Documentation/smartwatch1.png)
+
+![](https://github.com/revanthchakilam/5551_ASE_Assignments/blob/master/Lab4/Documentation/smartwatch2.png)
+
+### The smart app results with the text
+
+[smartwatch output](https://github.com/revanthchakilam/5551_ASE_Assignments/blob/master/Lab4/Documentation/smartwatch3.png)
+
+![](https://github.com/revanthchakilam/5551_ASE_Assignments/blob/master/Lab4/Documentation/smartwatch3.png)
+
