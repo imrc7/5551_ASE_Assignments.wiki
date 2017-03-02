@@ -17,6 +17,8 @@ Lab Assignment #6
 
 ## Head tracking
 
+### When the user moves his/her head in 360 degrees, the screen view also rotates in 360 degree manner 
+
 ![](https://github.com/revanthchakilam/5551_ASE_Assignments/blob/master/Lab6/Documentation/headtracking1.jpeg)
 
 ![](https://github.com/revanthchakilam/5551_ASE_Assignments/blob/master/Lab6/Documentation/headtracking2.jpeg)
@@ -25,11 +27,20 @@ Lab Assignment #6
 
 ## Audio
 
+### When the racing car starts moving we can hear the audio in the background. 
 ![](https://github.com/revanthchakilam/5551_ASE_Assignments/blob/master/Lab6/Documentation/audio1.jpeg)
 
 ![](https://github.com/revanthchakilam/5551_ASE_Assignments/blob/master/Lab6/Documentation/audio2.jpeg)
 
 ![](https://github.com/revanthchakilam/5551_ASE_Assignments/blob/master/Lab6/Documentation/audio3.jpeg)
+### code snippet for background audio
+![](https://github.com/revanthchakilam/5551_ASE_Assignments/blob/master/Lab6/Documentation/audio4.jpeg)
+
+## Video
+
+![](https://github.com/revanthchakilam/5551_ASE_Assignments/blob/master/Lab6/Documentation/video2.jpeg)
+
+![](https://github.com/revanthchakilam/5551_ASE_Assignments/blob/master/Lab6/Documentation/video1.jpeg)
 
 ## Game
 
