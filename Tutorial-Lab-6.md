@@ -6,7 +6,14 @@ StudentID: 16241583
 ***
 Lab Assignment #6
 ***
+
 # 1) Develop a Cardboard App: 360 Video Viewer with an additional feature
+
+## App Logo: Reality360
+![](https://github.com/revanthchakilam/5551_ASE_Assignments/blob/master/Lab6/Documentation/app%20logo.jpg)
+
+## App Icon: Reality360
+![](https://github.com/revanthchakilam/5551_ASE_Assignments/blob/master/Lab6/Documentation/appicon.JPG)
 
 ## Head tracking
 
@@ -15,6 +22,22 @@ Lab Assignment #6
 ![](https://github.com/revanthchakilam/5551_ASE_Assignments/blob/master/Lab6/Documentation/headtracking2.jpeg)
 
 ![](https://github.com/revanthchakilam/5551_ASE_Assignments/blob/master/Lab6/Documentation/headtracking3.jpeg)
+
+## Audio
+
+![](https://github.com/revanthchakilam/5551_ASE_Assignments/blob/master/Lab6/Documentation/audio1.jpeg)
+
+![](https://github.com/revanthchakilam/5551_ASE_Assignments/blob/master/Lab6/Documentation/audio2.jpeg)
+
+![](https://github.com/revanthchakilam/5551_ASE_Assignments/blob/master/Lab6/Documentation/audio3.jpeg)
+
+## Game
+
+![](https://github.com/revanthchakilam/5551_ASE_Assignments/blob/master/Lab6/Documentation/game1.jpeg)
+
+### When the blinking appears, we need to touch the screen and the colour box disappears.
+
+![](https://github.com/revanthchakilam/5551_ASE_Assignments/blob/master/Lab6/Documentation/game2.jpeg)
 
 # 2) Create an innovative application and deploy it on smart watch emulator
 
