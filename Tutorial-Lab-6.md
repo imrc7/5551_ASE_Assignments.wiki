@@ -1,4 +1,4 @@
- Name: Revanth Chakilam
+Name: Revanth Chakilam
 ***
 ClassID: 9
 ***
@@ -6,6 +6,8 @@ StudentID: 16241583
 ***
 Lab Assignment #6
 ***
+![](https://github.com/revanthchakilam/5551_ASE_Assignments/blob/master/Lab6/Documentation/headtracking1.jpeg)
+
 # 2) Create an innovative application and deploy it on smart watch emulator
 
 ### The smart watch loads as the below.
