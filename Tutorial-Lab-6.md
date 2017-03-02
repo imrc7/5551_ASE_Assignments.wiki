@@ -46,7 +46,7 @@ Lab Assignment #6
 
 ![](https://github.com/revanthchakilam/5551_ASE_Assignments/blob/master/Lab4/Documentation/smartwatch2.png)
 
-### The smart app results with the text
+### We can not see the output in the emulator as it can not take the voice input. We need to take the apk file from the project and install it any android device. The output may look as below. 
 
 [smartwatch output](https://github.com/revanthchakilam/5551_ASE_Assignments/blob/master/Lab4/Documentation/smartwatch3.png)
 
