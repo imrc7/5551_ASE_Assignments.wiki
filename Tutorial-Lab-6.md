@@ -6,9 +6,15 @@ StudentID: 16241583
 ***
 Lab Assignment #6
 ***
+# 1) Develop a Cardboard App: 360 Video Viewer with an additional feature
+
+## Head tracking
+
 ![](https://github.com/revanthchakilam/5551_ASE_Assignments/blob/master/Lab6/Documentation/headtracking1.jpeg)
 
+![](https://github.com/revanthchakilam/5551_ASE_Assignments/blob/master/Lab6/Documentation/headtracking2.jpeg)
 
+![](https://github.com/revanthchakilam/5551_ASE_Assignments/blob/master/Lab6/Documentation/headtracking3.jpeg)
 
 # 2) Create an innovative application and deploy it on smart watch emulator
 
@@ -32,7 +38,7 @@ Lab Assignment #6
 
 ![](https://github.com/revanthchakilam/5551_ASE_Assignments/blob/master/Lab5/Documentation/smart4.JPG)
 
-# (Lab 4) - Smart Watch Application.
+# (Previous Lab) - Smart Watch Application.
 
 ### Speech to text application
 
