@@ -15,6 +15,9 @@ Lab Assignment #6
 ## App Icon: Reality360
 ![](https://github.com/revanthchakilam/5551_ASE_Assignments/blob/master/Lab6/Documentation/appicon.JPG)
 
+## Home Page
+
+![](https://github.com/revanthchakilam/5551_ASE_Assignments/blob/master/Lab6/Documentation/home.png)
 ## Head tracking
 
 ### When the user moves his/her head in 360 degrees, the screen view also rotates in 360 degree manner 
