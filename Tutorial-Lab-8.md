@@ -50,10 +50,12 @@ Lab Assignment #8
 ### FlashLight: 
 ### Flash on button switches the flashlight to ON mode.
 -- code snippet
+
 ![](https://github.com/revanthchakilam/5551_ASE_Assignments/blob/master/Lab8/Documentation/code_flashon.JPG)
 
 ### Flash off button switches the flashlight to OFF mode.
 -- code snippet
+
 ![](https://github.com/revanthchakilam/5551_ASE_Assignments/blob/master/Lab8/Documentation/code_flashoff.JPG)
 
 ### Battery status: This plugin features the option to view the battery status whenever the power cable is plugged in and plugged out.
