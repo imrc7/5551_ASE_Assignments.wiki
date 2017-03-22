@@ -29,12 +29,11 @@ Lab Assignment #9
 
 ![](https://github.com/revanthchakilam/5551_ASE_Assignments/blob/master/Lab9/Documentation/Home3.JPG)
 
-### The first search gives the data result using Google Knowledge Graph Search API.
-### The data that we are able to view is fields like Role, description, and a link to Wikipedia.
+### The first search gives the data result using "Google Knowledge Graph Search API". The data that we are able to view is fields like Role, description, and a link to Wikipedia.
 
 ![](https://github.com/revanthchakilam/5551_ASE_Assignments/blob/master/Lab9/Documentation/Home4.JPG)
 
-### The second search gives the image of the searched query using the Google Image Search API.
+### The second search gives the image of the searched query using the "Google Image Search API".
 
 ![](https://github.com/revanthchakilam/5551_ASE_Assignments/blob/master/Lab9/Documentation/Home5.JPG)
 
