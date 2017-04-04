@@ -1,0 +1,1 @@
+AWS URL: http://sample-env.mfsbue2ur6.us-west-2.elasticbeanstalk.com/
